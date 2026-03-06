@@ -1,0 +1,12 @@
+# Dependencies
+app/node_modules/
+
+# Next.js
+app/.next/
+app/out/
+
+# Misc
+.DS_Store
+*.log
+.env*
+.vercel
